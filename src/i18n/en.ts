@@ -16,9 +16,9 @@ export const en = {
     line: "Line {{number}}"
   },
   home: {
-    vanity: "Project started in winter 2015 by Maël",
+    vanity: "GSS Team Secret Santa 2026",
     sponsor: "Support me on GitHub",
-    title: "Secret Santa Planner",
+    title: "Aptiv GSS Secret Santa",
     explanation: [
       "Welcome! This tool will help you arrange your holiday gift exchanges. Simply list all participants, and we'll randomly assign pairings according to the rules you set.",
       "You'll receive a unique link for each participant, which you'll have to share yourself (via email, Slack, etc). [<exampleLink>Example link</exampleLink>]",
