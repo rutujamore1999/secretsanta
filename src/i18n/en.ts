@@ -16,7 +16,7 @@ export const en = {
     line: "Line {{number}}"
   },
   home: {
-    vanity: "GSS Team Secret Santa 2026",
+    vanity: "Aptiv GSS Team Secret Santa 2026",
     sponsor: "Support me on GitHub",
     title: "Aptiv GSS Secret Santa",
     explanation: [
